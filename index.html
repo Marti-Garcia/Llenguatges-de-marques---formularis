@@ -1,39 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
+
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="estilos.css">
-    <title>Formularios chachis</title>
-  </head>
-  <body>
-    <header>
-      header chachi
-    </header>
-    <form action="" method="">
-      <!-- Aqui van els camps del formulari -->
-      <fieldset>
-          <legend>Dades personals:</legend>
-          <label for="nombre">Nom:</LABEL>
-          <input id="nombre" type="text" placeholder="El teu nom" required>
+    <link rel="stylesheet" href="estils.css">
+    <title>Marcador</title>
+</head>
 
-          <label for="email">Email</label>
-          <input type="email" name="" id="email" placeholder="El teu email" required>
+<body>
+    <h1>Marcador</h1>
 
-          <label for="pass">Contrasenya</label>
-          <input type="password" name="" id="pass" required>
-          
-          <label>
-            <input type="checkbox" name="Politica de privacitat" required>
-            <p>He llegit i accepto la politica de privacitat</p>
-          </label>
+    <!-- Dades equips -->
+    <form id="form-noms">
+        <Label for="input1">Equip local</Label>
+        <input type="text" id="input1" placeholder="Equip local aqui">
 
-          <legend id="inf_ad">Informació adicional:</legend>
-          <label for="Altre informació">Altre informació:</label>
-          <input id="Altre_informació" type="text" placeholder="Altre informació aqui">
+        <Label for="input2">Equip visitant</Label>
+        <input type="text" id="input2" placeholder="Equip visitant aqui">
 
-          <button type="submit">Enviar</button>
-        </fieldset>
+        <button type="submit">Guardar noms</button>
     </form>
-  </body>
+
+
+
+    <!-- Marcador -->
+    <div class="equip" id="equip1">
+        <h2 class="nom" id="local">Local</h2>
+        <p class="punts" id="punts1">0</p>
+
+        <button data-equip="1" data-suma="1">+1</button>
+        <button data-equip="1" data-suma="2">+2</button>
+        <button data-equip="1" data-suma="3">+3</button>
+    </div>
+
+    <div class="equip" id="equip2">
+        <h2 class="nom" id="visitant">Visitant</h2>
+        <p class="punts" id="punts2">0</p>
+
+        <button data-equip="2" data-suma="1">+1</button>
+        <button data-equip="2" data-suma="2">+2</button>
+        <button data-equip="2" data-suma="3">+3</button>
+    </div>
+
+    <!-- Reset -->
+    <button id="reset">Reset marcador</button>
+
+    <!-- Historial -->
+    <ul id="llista-historial">
+
+    </ul>
+
+    <script src="scripts.js"></script>
+</body>
+
 </html>

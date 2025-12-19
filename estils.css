@@ -1,0 +1,149 @@
+.lider{
+    color: green;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    background: #0f172a; 
+    color: #f8fafc;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+#form-noms {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+    justify-content: center;
+}
+
+#form-noms label {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+#form-noms input {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+}
+
+#form-noms button {
+    padding: 8px 16px;
+    background: #22c55e;
+    color: #022c22;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#form-noms button:hover {
+    background: #16a34a;
+}
+
+.equip {
+    background: #020617;
+    border-radius: 12px;
+    padding: 20px;
+    width: 260px;
+    margin: 10px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.nom {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.punts {
+    font-size: 4rem;
+    font-weight: bold;
+    margin: 15px 0;
+    color: #38bdf8;
+}
+
+.equip button {
+    margin: 5px;
+    padding: 10px 14px;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    background: #1e293b;
+    color: #f8fafc;
+    cursor: pointer;
+    transition: transform 0.1s, background 0.2s;
+}
+
+.equip button:hover {
+    background: #334155;
+    transform: translateY(-2px);
+}
+
+#reset {
+    margin: 25px 0;
+    padding: 10px 20px;
+    background: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#reset:hover {
+    background: #dc2626;
+}
+
+#llista-historial {
+    width: 90%;
+    max-width: 600px;
+    list-style: none;
+    margin-top: 20px;
+}
+
+#llista-historial li {
+    background: #020617;
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+@media (min-width: 700px) {
+    body {
+        flex-direction: column;
+    }
+
+    .equip {
+        display: inline-block;
+        vertical-align: top;
+    }
+}
